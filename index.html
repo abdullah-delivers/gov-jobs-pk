@@ -302,8 +302,28 @@ function render(){
   +(j.category?'<span>'+esc(j.category)+'</span>':"")
   +'</span>'
   +'<span class="foot"><span class="dl">Last date: <b style="color:var(--text)">'+fmtDate(j.deadline)+'</b></span><span class="go">Details →</span></span></button>'}).join("")}
-var CATIMG={"Police & Security":"https://southasianvoices.org/wp-content/uploads/2022/06/1024px-Parliament_House_Islamabad_by_Usman_Ghani-1024x616.jpeg","Health":"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg","IT & Cyber":"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg","Engineering":"https://southasianvoices.org/wp-content/uploads/2022/06/1024px-Parliament_House_Islamabad_by_Usman_Ghani-1024x616.jpeg","Education":"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg","Finance & Audit":"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg","Admin & Clerical":"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg","Other":"https://southasianvoices.org/wp-content/uploads/2022/06/1024px-Parliament_House_Islamabad_by_Usman_Ghani-1024x616.jpeg"};
-function catImg(j){return CATIMG[j.category]||CATIMG.Other}
+var FIELDIMG={
+aircraft:"https://www.michanikos.gr/uploads/monthly_2024_01/airplane-4974678.jpg.9ad75e2625e535b3f943e8ebc323aefa.jpg",
+petroleum:"https://images.pexels.com/photos/15893881/pexels-photo-15893881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+engineering:"https://www.sage.com/en-au/blog/wp-content/uploads/sites/5/2019/01/GettyImages-510162486-1064x810.jpg",
+police:"https://www.thenews.pk/assets/uploads/updates/2026-09-11/1436789_9861711_image-(82)_updates.jpg",
+health:"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg",
+education:"https://ai4beginners.com/wp-content/uploads/2025/02/AdobeStock_453531262-1024x684.jpeg",
+finance:"https://img.icons8.ru/external-phatplus-lineal-color-phatplus/1200/external-bank-calculator-tools-phatplus-lineal-color-phatplus.jpg",
+it:"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg",
+admin:"https://www.techjuice.pk/wp-content/uploads/2019/04/govt-office-pakistan-940x626.jpg",
+govt:"https://southasianvoices.org/wp-content/uploads/2022/06/1024px-Parliament_House_Islamabad_by_Usman_Ghani-1024x616.jpeg"};
+function catImg(j){var t=((j.title||"")+" "+(j.organisation||"")+" "+(j.department||"")+" "+(j.category||"")).toLowerCase();
+if(/aircraft|aviation|airport|basip|airline/.test(t))return FIELDIMG.aircraft;
+if(/petroleum|oil|gas|refinery|energy/.test(t))return FIELDIMG.petroleum;
+if(/engineer|engineering|machinery|works|architect|gis/.test(t))return FIELDIMG.engineering;
+if(/police|constable|security|rescue|narcotics|civil defence|probation|parole/.test(t))return FIELDIMG.police;
+if(/health|medical|hospital|doctor|nurse|cdc|disease/.test(t))return FIELDIMG.health;
+if(/education|teacher|school|college|university/.test(t))return FIELDIMG.education;
+if(/account|audit|finance|budget|bank/.test(t))return FIELDIMG.finance;
+if(/computer|network|data|information|it |cyber|software|digital/.test(t))return FIELDIMG.it;
+if(/clerk|stenographer|assistant|admin|office/.test(t))return FIELDIMG.admin;
+return FIELDIMG.govt}
 function bsBadge(j){return '<span class="bsbadge">'+esc(j.bps||"Scale: see official ad")+'</span>'}
 render();
 /* detail sheet */
