@@ -199,14 +199,14 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 
 <section class="block wrap">
 <div class="github"><div style="flex:1 1 420px">
-<h2>Host it on <span style="color:var(--accent)">GitHub Pages</span></h2>
-<p>This whole site is one self-contained <code>index.html</code> — no server, no database, just like a DNS tool page. Download the file, drop it into a GitHub repo, turn on <b style="color:#fff">Settings → Pages → Deploy from branch</b>, and it is live for everyone. To update listings later, replace that one file.</p>
-</div><button class="btn primary" id="dlBtn2" style="min-height:52px;font-size:1.02rem">⬇ Download index.html</button></div>
+<h2>Share <span style="color:var(--accent)">GOVJOBS PK</span></h2>
+<p>Know someone preparing for government jobs? Send them this page — deadlines, requirements and official apply links in one place, updated daily.</p>
+</div><button class="btn primary" id="shareBtn" style="min-height:52px;font-size:1.02rem">↗ Share this page</button></div>
 </section>
 
 <footer><div class="wrap">
-<b>GOVJOBS PK</b> — a single-file static page, ready for GitHub Pages.<br>
-Listings snapshot: 22 December 2026. Deadlines, posts and eligibility can change — the official advertisement on the linked portal is final. Salary is shown only where the advertisement summary states it; otherwise check the official ad for the BPS pay scale.
+<b>GOVJOBS PK</b> — built by <b>Muhammad Abdullah Khan</b> to help job seekers never miss a deadline.<br>
+⚠️ For information only — always verify the advertisement, eligibility, fee and closing date on the official portal before applying. Deadlines, posts and eligibility can change; the official advertisement is final. Salary is shown only where the advertisement states it; otherwise check the official ad for the BPS pay scale. Listings updated daily · Snapshot: 22 December 2026.
 </div></footer>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
@@ -355,5 +355,5 @@ function downloadPage(){
 $("#dlBtn").onclick=downloadPage;$("#dlBtn2").onclick=downloadPage;
 var toastTimer;function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},3400)}
 </script>
-</body>
+<script>document.getElementById('shareBtn').addEventListener('click',async()=>{const d={title:'GOVJOBS PK — Pakistan Government Jobs',text:'Pakistan government jobs with deadlines, requirements and official apply links — updated daily.',url:location.href};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(location.href);alert('Link copied — paste it anywhere to share.')}});</script></body>
 </html>
