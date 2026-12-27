@@ -338,7 +338,7 @@ $("#grid").addEventListener("click",function(e){var c=e.target.closest(".card");
 function row(label,val){return val?'<div><span>'+label+'</span><b>'+esc(val)+'</b></div>':""}
 function openJob(j){current=j;
  var n=daysLeft(j.deadline);
- $("#sheet").innerHTML='<button class="x" id="sheetX" aria-label="Close">✕</button><img class="sheetimg" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
+ $("#sheet").innerHTML='<button class="x" id="sheetX" aria-label="Close">✕</button><img class="sheetimg" onerror="this.onerror=null;this.src=&quot;images/govt.svg&quot;" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
  +'<span class="org">'+esc(j.organisation||"")+'</span><h3>'+esc(j.title)+'</h3>'+bsBadge(j)+' '+badge(j)
  +(j.summary?'<p class="summary">'+esc(j.summary)+'</p>':"")
  +'<div class="dgrid">'
