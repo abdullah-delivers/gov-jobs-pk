@@ -149,7 +149,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 <header><div class="wrap hbar">
 <a class="logo" href="#top"><span class="shield"><img src="logo.svg" alt="GOVJOBS PK logo" width="40" height="40" style="border-radius:11px"></span><span>GOV<em>JOBS</em> PK<small>PAKISTAN • SARKARI NAUKRI</small></span></a>
 <nav>
-<a href="#jobs">Jobs</a><a href="#portals">Official Portals</a><a href="#how">How to Apply</a><a href="blog.html">Blog</a>
+<a href="#jobs">Jobs</a><a href="scholarships.html">Scholarships & Internships</a><a href="#portals">Official Portals</a><a href="#how">How to Apply</a><a href="blog.html">Blog</a>
 <button class="hbtn" id="themeBtn" aria-label="Toggle day and night mode">☀ Day</button>
 <button class="hbtn" id="adjustBtn">⚙ Adjust</button>
 <button class="hbtn solid" id="dlBtn">⬇ GitHub file</button>
@@ -158,7 +158,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 <div class="hero" id="top"><div class="wrap">
 <span class="kicker"><span class="dot"></span> Listings snapshot • 27 Dec 2026</span>
 <h1>Every sarkari job.<br><span class="y">One page.</span> No missing deadlines.</h1>
-<p class="lead">PPSC, SPSC, BPSC, police, health, IT and federal posts — tap any job for requirements, scale, salary note and the official apply link. Set a calendar reminder so a closing date never slips past you.</p><img class="heroimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_House,_Islamabad_by_Usman_Ghani.jpg?width=1024" alt="Parliament House Islamabad, Pakistan">
+<p class="lead">PPSC, SPSC, BPSC, police, health, IT and federal posts — tap any job for requirements, scale, salary note and the official apply link. Set a calendar reminder so a closing date never slips past you.</p><img class="heroimg" src="images/govt.svg" alt="Parliament House Islamabad, Pakistan">
 <div class="stats" id="stats"></div>
 </div><div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div></div>
 
@@ -208,7 +208,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 <h2>Official government job portal — <span class="y">NJP</span></h2>
 <p class="sub">The Government of Pakistan's own National Jobs Portal is <b>njp.gov.pk</b> (run by NITB). Register free with CNIC + email, build one CV, apply with one click. Provincial commission jobs (PPSC, SPSC, KPPSC, BPSC) stay on their own portals. Never pay anyone for a government job — NJP registration is free.</p>
 <p><a class="btn primary" href="https://njp.gov.pk" target="_blank" rel="noopener">Open njp.gov.pk ↗</a></p>
-<div class="gallery"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_House,_Islamabad_by_Usman_Ghani.jpg?width=1024" alt="Parliament House Islamabad"><img src="https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg?auto=compress&cs=tinysrgb&w=940" alt="Government office in Pakistan"></div>
+<div class="gallery"><img src="images/govt.svg" alt="Parliament House Islamabad"><img src="images/admin.svg" alt="Government office in Pakistan"></div>
 <h2>Salary by scale — <span class="y">BS-14 to BS-16</span></h2>
 <p class="sub">Punjab BPS-2026 starting basic pay (from 1 July 2026). Advertisements print only the scale, not salary. Allowances (7% relief, house rent, medical, conveyance) are added on top, so take-home is higher.</p>
 <table class="sal"><tr><th>Scale</th><th>Starting basic / month</th><th>Yearly increment</th><th>Estimated take-home*</th><th>Example posts (PPSC 14/2026)</th></tr>
@@ -227,7 +227,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 <img src="logo.svg" alt="GOVJOBS PK logo" width="44" height="44" style="border-radius:12px"><br><b>GOVJOBS <span style="color:var(--accent)">PK</span></b> · Built by Muhammad Abdullah Khan<br>
 <a href="https://www.linkedin.com/in/muhammad-abdullah-khan-deliverability" target="_blank" rel="noopener" style="display:inline-block;margin:10px 12px">LinkedIn ↗</a>
 <a href="https://github.com/abdullah-delivers" target="_blank" rel="noopener" style="display:inline-block;margin:10px 12px">GitHub ↗</a>
-<a href="blog.html" style="display:inline-block;margin:10px 12px">Blog</a><br>
+<a href="scholarships.html" style="display:inline-block;margin:10px 12px">Scholarships & Internships</a><a href="blog.html" style="display:inline-block;margin:10px 12px">Blog</a><br>
 <small>⚠️ For information only — always verify on the official portal before applying. © 2026 GOVJOBS PK · Parliament House photo: Usman Ghani, Wikimedia Commons (CC BY-SA)</small>
 </div></footer>
 
@@ -298,7 +298,7 @@ function render(){
  $("#empty").hidden=list.length>0;
  $("#grid").innerHTML=list.map(function(j,i){
   var idx=JOBS.indexOf(j);
-  return'<button class="card" data-i="'+idx+'" style="animation-delay:'+Math.min(i*45,450)+'ms"><img class="cardimg" loading="eager" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=FIELDIMG.govt" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
+  return'<button class="card" data-i="'+idx+'" style="animation-delay:'+Math.min(i*45,450)+'ms"><img class="cardimg" loading="eager" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/govt.svg'" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
   +'<span class="top"><span class="org">'+esc(j.organisation||j.province||"Government")+'</span>'+badge(j)+'</span>'
   +'<h3>'+esc(j.title)+'</h3>'+bsBadge(j)
   +'<span class="meta">'
@@ -309,16 +309,16 @@ function render(){
   +'</span>'
   +'<span class="foot"><span class="dl">Last date: <b style="color:var(--text)">'+fmtDate(j.deadline)+'</b></span><span class="go">Details →</span></span></button>'}).join("")}
 var FIELDIMG={
-aircraft:"https://images.pexels.com/photos/358319/pexels-photo-358319.jpeg?auto=compress&cs=tinysrgb&w=940",
-petroleum:"https://images.pexels.com/photos/15893881/pexels-photo-15893881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-engineering:"https://images.pexels.com/photos/15893881/pexels-photo-15893881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-police:"https://images.pexels.com/photos/923681/pexels-photo-923681.jpeg?auto=compress&cs=tinysrgb&w=940",
-health:"https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=940",
-education:"https://images.pexels.com/photos/256395/pexels-photo-256395.jpeg?auto=compress&cs=tinysrgb&w=940",
-finance:"https://img.icons8.ru/external-phatplus-lineal-color-phatplus/1200/external-bank-calculator-tools-phatplus-lineal-color-phatplus.jpg",
-it:"https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=940",
-admin:"https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg?auto=compress&cs=tinysrgb&w=940",
-govt:"https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_House,_Islamabad_by_Usman_Ghani.jpg?width=1024"};
+aircraft:"images/aircraft.svg",
+petroleum:"images/petroleum.svg",
+engineering:"images/engineering.svg",
+police:"images/police.svg",
+health:"images/health.svg",
+education:"images/education.svg",
+finance:"images/finance.svg",
+it:"images/it.svg",
+admin:"images/admin.svg",
+govt:"images/govt.svg"};
 function catImg(j){var t=((j.title||"")+" "+(j.organisation||"")+" "+(j.department||"")+" "+(j.category||"")).toLowerCase();
 if(/aircraft|aviation|airport|basip|airline/.test(t))return FIELDIMG.aircraft;
 if(/petroleum|oil|gas|refinery|energy/.test(t))return FIELDIMG.petroleum;
