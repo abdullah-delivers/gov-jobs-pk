@@ -1,6 +1,72 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Blog — GOVJOBS PK</title><link rel="icon" type="image/svg+xml" href="logo.svg"><meta name="description" content="Guides for government job seekers in Pakistan: how to apply, BPS salaries, PPSC explained, and scam safety.">
-<style>body{margin:0;background:#0a0a0a;color:#eee;font-family:system-ui,sans-serif}header,footer{background:#000;border-bottom:3px solid #ffd400;padding:18px}footer{border-top:3px solid #ffd400;border-bottom:0;text-align:center;color:#aaa}a{color:#ffd400;text-decoration:none}.wrap{max-width:900px;margin:auto;padding:24px}article{background:#141414;border:1px solid #333;border-top:4px solid #ffd400;border-radius:14px;padding:22px;margin:18px 0}article h2{margin:6px 0}.tag{color:#ffd400;font-weight:700;font-size:.8rem;text-transform:uppercase}.date{color:#888;font-size:.9rem}p{color:#ccc;line-height:1.7}</style></head>
+<style>body{margin:0;background:#0a0a0a;color:#eee;font-family:system-ui,sans-serif}header,footer{background:#000;border-bottom:3px solid #ffd400;padding:18px}footer{border-top:3px solid #ffd400;border-bottom:0;text-align:center;color:#aaa}a{color:#ffd400;text-decoration:none}.wrap{max-width:900px;margin:auto;padding:24px}article{background:#141414;border:1px solid #333;border-top:4px solid #ffd400;border-radius:14px;padding:22px;margin:18px 0}article h2{margin:6px 0}.tag{color:#ffd400;font-weight:700;font-size:.8rem;text-transform:uppercase}.date{color:#888;font-size:.9rem}p{color:#ccc;line-height:1.7}
+
+/* === MIDNIGHT GOLD PRO (Theme A, chosen 30 Dec 2026) === */
+:root{--yellow:#FFC400;--accent:#FFC400}
+::selection{background:#FFC400;color:#111}
+html{scrollbar-color:#FFC400 #111}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#111}
+::-webkit-scrollbar-thumb{background:linear-gradient(#FFC400,#b8860b);border-radius:99px;border:2px solid #111}
+:focus-visible{outline:3px solid rgba(255,196,0,.75);outline-offset:2px;border-radius:8px}
+body{background-image:radial-gradient(900px 420px at 88% -120px,rgba(255,196,0,.14),transparent 62%),radial-gradient(700px 380px at -10% 30%,rgba(255,196,0,.06),transparent 60%);background-attachment:fixed}
+html[data-theme="light"] body{background-image:radial-gradient(900px 420px at 88% -120px,rgba(255,196,0,.28),transparent 62%)}
+header{backdrop-filter:blur(14px) saturate(1.25);-webkit-backdrop-filter:blur(14px) saturate(1.25);background:rgba(8,8,8,.92);box-shadow:0 10px 34px rgba(0,0,0,.35)}
+.logo .shield,.logo img{transition:transform .3s cubic-bezier(.2,.9,.3,1.4)}
+.logo:hover .shield,.logo:hover img{transform:rotate(-5deg) scale(1.07)}
+nav a,.hbtn{transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+nav a:hover,.hbtn:hover{transform:translateY(-2px)}
+.hbtn.solid:hover{box-shadow:0 10px 24px rgba(255,196,0,.32)}
+.hero{background:radial-gradient(760px 320px at 86% -60px,rgba(255,196,0,.34),transparent 62%),linear-gradient(135deg,#050505,#1a1605 72%,#080808)}
+h1 .y,.y{background:linear-gradient(100deg,#FFC400,#ffe27a,#FFC400);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:mgGold 4.5s ease-in-out infinite}
+html[data-theme="light"] h2 .y{background:linear-gradient(100deg,#9a7400,#d9a400,#9a7400);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes mgGold{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.kicker{box-shadow:0 8px 22px rgba(255,196,0,.28)}
+.stat{transition:transform .28s,box-shadow .28s,border-color .28s}
+.stat:hover{transform:translateY(-5px);border-color:rgba(255,196,0,.65);box-shadow:0 16px 34px rgba(0,0,0,.32),0 0 0 1px rgba(255,196,0,.18)}
+.stat b{color:#FFC400}
+.ticker:hover .track{animation-play-state:paused}
+.filters{backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2)}
+.search input,select{transition:border-color .25s,box-shadow .25s,transform .25s}
+.search input:focus,select:focus{outline:none;border-color:#FFC400;box-shadow:0 0 0 4px rgba(255,196,0,.18);transform:translateY(-1px)}
+.chip{transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.chip:hover{transform:translateY(-2px);border-color:#FFC400}
+.chip.on{box-shadow:0 8px 20px rgba(255,196,0,.3)}
+.card,article,.blogcard{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.3,1),box-shadow .3s,border-color .3s}
+.card:before,article:before,.blogcard:before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,#FFC400,#ffe27a);transition:width .4s ease;z-index:2}
+.card:hover,article:hover,.blogcard:hover{transform:translateY(-6px) rotate(-.35deg);border-color:rgba(255,196,0,.8);box-shadow:0 22px 44px rgba(0,0,0,.34),0 0 0 1px rgba(255,196,0,.14)}
+.card:hover:before,article:hover:before,.blogcard:hover:before{width:100%}
+.card:active{transform:translateY(-2px) scale(.995)}
+.cardimg,.sheetimg,.heroimg{transition:transform .45s ease,filter .45s ease}
+.card:hover .cardimg{transform:scale(1.035);filter:saturate(1.12)}
+.badge.hot{animation:mgPulse 1.5s ease-in-out infinite}
+@keyframes mgPulse{50%{opacity:.55;transform:scale(.97)}}
+.card .foot .go{transition:transform .22s,box-shadow .22s}
+.card:hover .foot .go{transform:translateX(3px);box-shadow:0 8px 18px rgba(255,196,0,.32)}
+.portal,.step{transition:transform .28s,border-color .28s,box-shadow .28s}
+.portal:hover,.step:hover{transform:translateY(-5px);border-color:rgba(255,196,0,.75);box-shadow:0 18px 36px rgba(0,0,0,.3)}
+.step:hover .n{transform:rotate(-6deg) scale(1.08)}
+.step .n{transition:transform .3s cubic-bezier(.2,.9,.3,1.4)}
+.btn{position:relative;overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s}
+.btn:hover{transform:translateY(-2px);border-color:#FFC400}
+.btn.primary:hover{box-shadow:0 12px 26px rgba(255,196,0,.34)}
+.btn:active{transform:scale(.97)}
+.btn.primary:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55),transparent 70%);transform:translateX(-125%);pointer-events:none}
+.btn.primary:hover:after{animation:mgShine .7s ease}
+@keyframes mgShine{to{transform:translateX(125%)}}
+.sheet{border:1px solid rgba(255,196,0,.45);box-shadow:0 34px 90px rgba(0,0,0,.65),0 0 0 1px rgba(255,196,0,.12)}
+.sheet .x{transition:transform .25s,background .25s,color .25s}
+.sheet .x:hover{transform:rotate(90deg);background:#FFC400;color:#111}
+.mg-reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.3,1)}
+.mg-reveal.mg-in{opacity:1;transform:none}
+footer a{transition:color .2s,transform .2s}
+footer a:hover{transform:translateX(3px)}
+@media(max-width:640px){.card:hover{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.mg-reveal{opacity:1;transform:none}}
+html.noanim .mg-reveal{opacity:1;transform:none}
+html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
+</style></head>
 <body><header><img src="logo.svg" alt="GOVJOBS PK logo" width="44" height="44" style="vertical-align:middle;border-radius:12px;margin-right:10px"><b style="font-size:1.3rem">GOVJOBS <span style="color:#ffd400">PK</span> Blog</b> &nbsp; <a href="index.html">← Back to Jobs</a></header>
 <div class="wrap"><h1>Blog</h1><p>Guides for government job seekers in Pakistan.</p><div id="posts"></div></div>
 <footer><img src="logo.svg" alt="GOVJOBS PK logo" width="40" height="40" style="border-radius:11px"><br><b>GOVJOBS PK</b> · Built by Muhammad Abdullah Khan<br><a href="https://www.linkedin.com/in/muhammad-abdullah-khan-deliverability" target="_blank" rel="noopener">LinkedIn ↗</a> &nbsp; <a href="https://github.com/abdullah-delivers" target="_blank" rel="noopener">GitHub ↗</a><br><small>⚠️ For information only — always verify on the official portal before applying. © 2026 GOVJOBS PK</small></footer>
@@ -14,4 +80,40 @@ const POSTS=[
 {tag:"Safety",date:"22 December 2026",title:"Never pay for a government job",body:"No agent can sell you a government post. NJP registration is free, commissions take only the official challan fee, and anyone promising a job for money is running a scam. Verify every ad on the official portal."}
 ];
 document.getElementById('posts').innerHTML=POSTS.map(p=>`<article><span class="tag">${p.tag}</span> <span class="date">${p.date}</span><h2>${p.title}</h2><p>${p.body}</p></article>`).join('');
-</script><p style="text-align:center"><a href="scholarships.html">Scholarships & Internships</a></p></body></html>
+</script><p style="text-align:center"><a href="scholarships.html">Scholarships & Internships</a></p>
+
+<script>
+/* Midnight Gold Pro reactions: counters + scroll reveal (progressive, safe if unsupported) */
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function animateCount(el){
+    var raw = (el.textContent||'').trim();
+    var num = parseInt(raw.replace(/[^0-9]/g,''),10);
+    if(!isFinite(num) || reduced || document.documentElement.classList.contains('noanim')) return;
+    var start = null, dur = 950;
+    function tick(t){
+      if(!start) start = t;
+      var p = Math.min(1,(t-start)/dur);
+      var eased = 1-Math.pow(1-p,3);
+      el.textContent = Math.round(num*eased).toLocaleString();
+      if(p<1) requestAnimationFrame(tick); else el.textContent = raw;
+    }
+    requestAnimationFrame(tick);
+  }
+  function init(){
+    document.querySelectorAll('.stat b').forEach(animateCount);
+    var targets = document.querySelectorAll('section.block,.portal,.step,article,.blogcard,.github');
+    if(!('IntersectionObserver' in window) || reduced){ return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('mg-in'); io.unobserve(en.target); }
+      });
+    },{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+    targets.forEach(function(el){ el.classList.add('mg-reveal'); io.observe(el); });
+    /* Safety: never leave content hidden */
+    setTimeout(function(){ document.querySelectorAll('.mg-reveal').forEach(function(el){ el.classList.add('mg-in'); }); }, 3500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+</body></html>
