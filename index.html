@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="GOVJOBS PK — Pakistan government jobs in one place. PPSC, FPSC, SPSC, BPSC, KP Police and more, with deadlines, requirements and apply links.">
+<link rel="preload" as="image" href="images/govt.svg" fetchpriority="high">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <title>GOVJOBS PK — Pakistan Government Jobs</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -209,6 +210,23 @@ footer a:hover{transform:translateX(3px)}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.mg-reveal{opacity:1;transform:none}}
 html.noanim .mg-reveal{opacity:1;transform:none}
 html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
+
+
+/* === PICTURE PERF (30 Dec 2026): fast, full-frame, no layout shift === */
+.cardimg{width:100%;height:auto;min-height:0;aspect-ratio:940/520;object-fit:cover;background:linear-gradient(120deg,#161616,#242005,#161616);background-size:220% 100%;animation:mgImgIn .55s ease both}
+.sheetimg{width:100%;height:auto;aspect-ratio:940/520;object-fit:cover;background:#161616}
+.heroimg{width:100%;height:auto;max-height:340px;aspect-ratio:940/520;object-fit:cover;background:#111}
+@keyframes mgImgIn{from{opacity:.25}to{opacity:1}}
+.card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+section.block{content-visibility:auto;contain-intrinsic-size:auto 520px}
+@media(max-width:700px){
+  body{background-attachment:scroll}
+  header,.filters{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .heroimg{max-height:230px}
+  .card{contain-intrinsic-size:auto 400px}
+}
+@media(prefers-reduced-motion:reduce){.cardimg{animation:none}}
+html.noanim .cardimg{animation:none}
 </style>
 </head>
 <body>
@@ -224,7 +242,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <div class="hero" id="top"><div class="wrap">
 <span class="kicker"><span class="dot"></span> Listings snapshot • 30 Dec 2026</span>
 <h1>Every sarkari job.<br><span class="y">One page.</span> No missing deadlines.</h1>
-<p class="lead">PPSC, SPSC, BPSC, police, health, IT and federal posts — tap any job for requirements, scale, salary note and the official apply link. Set a calendar reminder so a closing date never slips past you.</p><img class="heroimg" src="images/govt.svg" alt="Parliament House Islamabad, Pakistan">
+<p class="lead">PPSC, SPSC, BPSC, police, health, IT and federal posts — tap any job for requirements, scale, salary note and the official apply link. Set a calendar reminder so a closing date never slips past you.</p><img class="heroimg" src="images/govt.svg" alt="Parliament House Islamabad, Pakistan" width="940" height="520" fetchpriority="high" decoding="async">
 <div class="stats" id="stats"></div>
 </div><div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div></div>
 
@@ -364,7 +382,7 @@ function render(){
  $("#empty").hidden=list.length>0;
  $("#grid").innerHTML=list.map(function(j,i){
   var idx=JOBS.indexOf(j);
-  return'<button class="card" data-i="'+idx+'" style="animation-delay:'+Math.min(i*45,450)+'ms"><img class="cardimg" loading="eager" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=&quot;images/govt.svg&quot;" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
+  return'<button class="card" data-i="'+idx+'" style="animation-delay:'+Math.min(i*45,450)+'ms"><img class="cardimg" width="940" height="520" decoding="async" loading="'+(i<3?'eager':'lazy')+'" fetchpriority="'+(i<3?'high':'low')+'" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=&quot;images/govt.svg&quot;" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
   +'<span class="top"><span class="org">'+esc(j.organisation||j.province||"Government")+'</span>'+badge(j)+'</span>'
   +'<h3>'+esc(j.title)+'</h3>'+bsBadge(j)
   +'<span class="meta">'
@@ -404,7 +422,7 @@ $("#grid").addEventListener("click",function(e){var c=e.target.closest(".card");
 function row(label,val){return val?'<div><span>'+label+'</span><b>'+esc(val)+'</b></div>':""}
 function openJob(j){current=j;
  var n=daysLeft(j.deadline);
- $("#sheet").innerHTML='<button class="x" id="sheetX" aria-label="Close">✕</button><img class="sheetimg" onerror="this.onerror=null;this.src=&quot;images/govt.svg&quot;" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
+ $("#sheet").innerHTML='<button class="x" id="sheetX" aria-label="Close">✕</button><img class="sheetimg" width="940" height="520" decoding="async" onerror="this.onerror=null;this.src=&quot;images/govt.svg&quot;" src="'+catImg(j)+'" alt="'+esc(j.category||"Government job")+'">'
  +'<span class="org">'+esc(j.organisation||"")+'</span><h3>'+esc(j.title)+'</h3>'+bsBadge(j)+' '+badge(j)
  +(j.summary?'<p class="summary">'+esc(j.summary)+'</p>':"")
  +'<div class="dgrid">'

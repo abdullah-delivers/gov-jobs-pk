@@ -66,8 +66,25 @@ footer a:hover{transform:translateX(3px)}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.mg-reveal{opacity:1;transform:none}}
 html.noanim .mg-reveal{opacity:1;transform:none}
 html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
+
+
+/* === PICTURE PERF (30 Dec 2026): fast, full-frame, no layout shift === */
+.cardimg{width:100%;height:auto;min-height:0;aspect-ratio:940/520;object-fit:cover;background:linear-gradient(120deg,#161616,#242005,#161616);background-size:220% 100%;animation:mgImgIn .55s ease both}
+.sheetimg{width:100%;height:auto;aspect-ratio:940/520;object-fit:cover;background:#161616}
+.heroimg{width:100%;height:auto;max-height:340px;aspect-ratio:940/520;object-fit:cover;background:#111}
+@keyframes mgImgIn{from{opacity:.25}to{opacity:1}}
+.card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+section.block{content-visibility:auto;contain-intrinsic-size:auto 520px}
+@media(max-width:700px){
+  body{background-attachment:scroll}
+  header,.filters{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .heroimg{max-height:230px}
+  .card{contain-intrinsic-size:auto 400px}
+}
+@media(prefers-reduced-motion:reduce){.cardimg{animation:none}}
+html.noanim .cardimg{animation:none}
 </style></head>
-<body><header><img src="logo.svg" alt="GOVJOBS PK logo" width="44" height="44" style="vertical-align:middle;border-radius:12px;margin-right:10px"><b style="font-size:1.3rem">GOVJOBS <span style="color:#ffd400">PK</span> Blog</b> &nbsp; <a href="index.html">← Back to Jobs</a></header>
+<body><header><img src="logo.svg" alt="GOVJOBS PK logo" width="44" height="44" style="vertical-align:middle;border-radius:12px;margin-right:10px" decoding="async"><b style="font-size:1.3rem">GOVJOBS <span style="color:#ffd400">PK</span> Blog</b> &nbsp; <a href="index.html">← Back to Jobs</a></header>
 <div class="wrap"><h1>Blog</h1><p>Guides for government job seekers in Pakistan.</p><div id="posts"></div></div>
 <footer><img src="logo.svg" alt="GOVJOBS PK logo" width="40" height="40" style="border-radius:11px"><br><b>GOVJOBS PK</b> · Built by Muhammad Abdullah Khan<br><a href="https://www.linkedin.com/in/muhammad-abdullah-khan-deliverability" target="_blank" rel="noopener">LinkedIn ↗</a> &nbsp; <a href="https://github.com/abdullah-delivers" target="_blank" rel="noopener">GitHub ↗</a><br><small>⚠️ For information only — always verify on the official portal before applying. © 2026 GOVJOBS PK</small></footer>
 <script>

@@ -2,6 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Scholarships & Internships — GOVJOBS PK</title>
 <meta name="description" content="Fully funded scholarships and international internships with deadlines, funding, eligibility and official links.">
+<link rel="preload" as="image" href="images/scholarship.svg" fetchpriority="high">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <style>
 :root{--yellow:#FFD400;--bg:#0a0a0a;--card:#151515;--surface:#1c1c1c;--text:#fff;--muted:#bbb;--line:#2b2b2b}
@@ -89,6 +90,23 @@ footer a:hover{transform:translateX(3px)}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.mg-reveal{opacity:1;transform:none}}
 html.noanim .mg-reveal{opacity:1;transform:none}
 html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
+
+
+/* === PICTURE PERF (30 Dec 2026): fast, full-frame, no layout shift === */
+.cardimg{width:100%;height:auto;min-height:0;aspect-ratio:940/520;object-fit:cover;background:linear-gradient(120deg,#161616,#242005,#161616);background-size:220% 100%;animation:mgImgIn .55s ease both}
+.sheetimg{width:100%;height:auto;aspect-ratio:940/520;object-fit:cover;background:#161616}
+.heroimg{width:100%;height:auto;max-height:340px;aspect-ratio:940/520;object-fit:cover;background:#111}
+@keyframes mgImgIn{from{opacity:.25}to{opacity:1}}
+.card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+section.block{content-visibility:auto;contain-intrinsic-size:auto 520px}
+@media(max-width:700px){
+  body{background-attachment:scroll}
+  header,.filters{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .heroimg{max-height:230px}
+  .card{contain-intrinsic-size:auto 400px}
+}
+@media(prefers-reduced-motion:reduce){.cardimg{animation:none}}
+html.noanim .cardimg{animation:none}
 </style></head><body>
 <header><div class="wrap hbar"><a class="logo" href="index.html"><img src="logo.svg" width="40" height="40" alt="GOVJOBS PK logo">GOV<em>JOBS</em> PK</a>
 <nav><a href="index.html">Jobs</a><a href="scholarships.html">Scholarships & Internships</a><a href="blog.html">Blog</a>
@@ -96,12 +114,12 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <section class="hero"><div class="wrap"><span class="kicker">Updated 28 Dec 2026 • Official links only</span>
 <h1>Scholarships &<br><span class="y">Internships</span></h1>
 <p class="lead">Fully funded master's scholarships and international internships in one place — deadline, funding, eligibility and the official apply link for every programme. Always verify on the official page before applying or paying any fee.</p>
-<img class="heroimg" src="images/scholarship.svg" alt="Scholarships poster">
+<img class="heroimg" src="images/scholarship.svg" alt="Scholarships poster" width="940" height="520" fetchpriority="high" decoding="async">
 </div></section>
 <main class="wrap"><div class="filters"><input id="q" type="search" placeholder="Search country, programme, funding… e.g. Qatar, GSoC, Russia">
 <select id="type"><option value="">All programmes</option><option>Scholarship</option><option>Internship</option></select></div>
 <p id="count" class="muted"></p><div class="grid" id="grid"><article class="card" data-type="Scholarship" data-search="scholarship kaust fellowship — ms computer science saudi arabia open full tuition + us$20,000/year stipend + housing + health insurance + relocation">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Saudi Arabia</span><span class="badge">Open</span></div>
 <h3>KAUST Fellowship — MS Computer Science</h3>
 <p><b>Deadline:</b> 3 Jan 2027</p>
@@ -109,7 +127,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Bachelor&#x27;s in related field, GPA 3.0+, IELTS 7.0 (6.5 each) before enrolment, 3 referees</p>
 <p class="muted">Apply for admission only; fellowship is automatic if admitted. No application fee. Submit 1–2 Jan, do not wait for last day.</p>
 <a class="btn" href="https://admissions.kaust.edu.sa/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship cybersure erasmus mundus — cybersecurity &amp; assurance norway + europe open tuition + €1,400/month (€16,800/year) + travel + insurance">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Norway + Europe</span><span class="badge">Open</span></div>
 <h3>CYBERSURE Erasmus Mundus — Cybersecurity &amp; Assurance</h3>
 <p><b>Deadline:</b> 4 Jan 2027, 23:59 GMT+1; English by 18 Jan 2027</p>
@@ -117,7 +135,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Non-EU/EEA: final degree certificate + consolidated transcript by deadline; IELTS 6.5 / Writing 6.0</p>
 <p class="muted">Two-year joint master&#x27;s, Year 1 NTNU Norway, Year 2 at partner university. No fee. Only apply if degree certificate can issue before 4 Jan.</p>
 <a class="btn" href="https://www.cybersure-master.eu/faq" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship qatar university — msc computing full scholarship qatar open full tuition + qar 6,000/month stipend + housing allowance + airfare + healthcare">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Qatar</span><span class="badge">Open</span></div>
 <h3>Qatar University — MSc Computing Full Scholarship</h3>
 <p><b>Deadline:</b> 28 Feb 2027</p>
@@ -125,7 +143,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> GPA 2.80+, IELTS 6.0 or English-medium degree, full-time study, interview</p>
 <p class="muted">No separate scholarship form; departments nominate outstanding admitted students. Admission does not guarantee scholarship. Fee QAR 350.</p>
 <a class="btn" href="https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship türkiye burslari (türkiye scholarships) türkiye opens 10 jan 2027 tuition + stipend + accommodation + health insurance + turkish course + flights">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Türkiye</span><span class="badge">Opens 10 Jan 2027</span></div>
 <h3>Türkiye Burslari (Türkiye Scholarships)</h3>
 <p><b>Deadline:</b> 20 Feb 2027</p>
@@ -133,7 +151,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Master&#x27;s grade/age rules in TBBS; verify programme language and test requirements</p>
 <p class="muted">Apply free only on TBBS. Suggested order: METU Ankara non-thesis first, Sabancı Istanbul second. Submit by 10 Feb, not last day.</p>
 <a class="btn" href="https://www.turkiyeburslari.gov.tr/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship brunei darussalam government scholarship (bdgs) — utb msc cyber security brunei open tuition + accommodation + allowances + return airfare + insurance">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Brunei</span><span class="badge">Open</span></div>
 <h3>Brunei Darussalam Government Scholarship (BDGS) — UTB MSc Cyber Security</h3>
 <p><b>Deadline:</b> 15 Feb 2027, 23:59 Brunei time</p>
@@ -141,7 +159,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Master&#x27;s age 35 or below on 1 Jul 2027; IELTS 6.0 or equivalent</p>
 <p class="muted">Dual application: BDGS portal plus separate university application (UTB for cyber security). Both are mandatory.</p>
 <a class="btn" href="https://www.mfa.gov.bn/pages/ONLINE-BDGS.aspx" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship ntust scholarship — international graduate students taiwan opens 1 jan 2027 tuition/fees waived + nt$12,000/month full or nt$9,000/month partial (master&#x27;s)">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Taiwan</span><span class="badge">Opens 1 Jan 2027</span></div>
 <h3>NTUST Scholarship — International Graduate Students</h3>
 <p><b>Deadline:</b> 9 Mar 2027, 12:00 Taiwan time</p>
@@ -149,7 +167,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> English-taught master&#x27;s, study plan, 2 referees, documents in PDF</p>
 <p class="muted">Tick scholarship inside admission application. Fee US$30 per department. Renewal depends on performance/advisor.</p>
 <a class="btn" href="https://www.admission.ntust.edu.tw/p/450-1052-150831,c0.php?Lang=en" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship global korea scholarship (gks-g) south korea watch feb 2027 tuition + airfare + monthly allowance + 1 year korean language">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">South Korea</span><span class="badge">Watch Feb 2027</span></div>
 <h3>Global Korea Scholarship (GKS-G)</h3>
 <p><b>Deadline:</b> Embassy/university track dates in 2027 guideline</p>
@@ -157,7 +175,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Under 40, GPA equivalent 80%+ or top 20%, bachelor&#x27;s degree</p>
 <p class="muted">Embassy track or university track, not both. Korean TOPIK 3 needed before degree starts. Check Pakistan quota in guideline.</p>
 <a class="btn" href="https://graduate2.korea.ac.kr/scholarship/gkscholarships.html" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship malaysia international scholarship (mis) malaysia watch next call tuition support + monthly allowance per current guideline">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Malaysia</span><span class="badge">Watch next call</span></div>
 <h3>Malaysia International Scholarship (MIS)</h3>
 <p><b>Deadline:</b> 2026 round closed 3 Apr 2026; 2027 call not announced</p>
@@ -165,7 +183,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Master&#x27;s CGPA 3.00+, age 40 or below, IELTS 6.0 / TOEFL / MOI letter, 2 referees</p>
 <p class="muted">Apply only on MOHE system when call opens. Research proposal needed for master&#x27;s by research.</p>
 <a class="btn" href="https://biasiswa.mohe.gov.my/INTER/index.php" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship indonesia knb scholarship indonesia watch next call tuition + living/research/book allowances + language training">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Indonesia</span><span class="badge">Watch next call</span></div>
 <h3>Indonesia KNB Scholarship</h3>
 <p><b>Deadline:</b> Annual schedule on official portal</p>
@@ -173,7 +191,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Master&#x27;s age 35 or below, IELTS 6.0 / TOEFL equivalent, embassy recommendation</p>
 <p class="muted">Bahasa Indonesia training required; many programmes taught in Bahasa. Embassy recommendation letter is compulsory.</p>
 <a class="btn" href="https://knb.kemendikbudristek.net/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship brazil pec-pg brazil final list pending r$2,100/month master&#x27;s for 24 months + health support; tuition free at public universities">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Brazil</span><span class="badge">Final list pending</span></div>
 <h3>Brazil PEC-PG</h3>
 <p><b>Deadline:</b> University selections after final participating list</p>
@@ -181,7 +199,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Pakistan is a participating country; research project, Lattes CV, ORCID</p>
 <p class="muted">Apply directly to selected university programme. Portuguese is the main barrier; outbound flight and first weeks are own cost.</p>
 <a class="btn" href="https://inscricao.capes.gov.br/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship brazil gcub-mob brazil closed / next ~mid-2027 tuition-free place + stipend per university call">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Brazil</span><span class="badge">Closed / next ~mid-2027</span></div>
 <h3>Brazil GCUB-Mob</h3>
 <p><b>Deadline:</b> 2026 round closed 6 Jul 2026</p>
@@ -189,7 +207,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Master&#x27;s/PhD, intermediate Portuguese before thesis defence</p>
 <p class="muted">Large multi-university call. Watch official GCUB announcement for next edition.</p>
 <a class="btn" href="https://www.gcub.org.br/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship concordia masc cybersecurity engineering (thesis funding route) canada — montreal open thesis funding package possible: supervisor/ta/awards; only accept strong written funding">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Canada — Montreal</span><span class="badge">Open</span></div>
 <h3>Concordia MASc Cybersecurity Engineering (thesis funding route)</h3>
 <p><b>Deadline:</b> 1 Mar 2027 international</p>
@@ -197,7 +215,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> GPA 3.0+, IELTS 6.5, supervisor fit, 2 referees</p>
 <p class="muted">Email 3–5 security professors first with CV + SOC/email-security research idea. Quebec CAQ + study permit proof needed; funding letter counts.</p>
 <a class="btn" href="https://www.concordia.ca/academics/graduate/cybersecurity-engineering-masc.html" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship university of alberta msc computing science (thesis) canada — edmonton next cycle thesis funding via supervisor/ta/awards, not guaranteed">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Canada — Edmonton</span><span class="badge">Next cycle</span></div>
 <h3>University of Alberta MSc Computing Science (thesis)</h3>
 <p><b>Deadline:</b> Fall 2027 deadline was 15 Dec 2026</p>
@@ -205,7 +223,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> GPA 3.0 on last 60 units, IELTS 7.0 (6.5 each)</p>
 <p class="muted">Reachable top-tier option, cheap living, no provincial sales tax. Prepare for next cycle.</p>
 <a class="btn" href="https://www.ualberta.ca/en/graduate-studies/index.html" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship waterloo / toronto msc computer science (thesis) canada reach waterloo funding package reported cad 51,990 first year for internationals">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Canada</span><span class="badge">Reach</span></div>
 <h3>Waterloo / Toronto MSc Computer Science (thesis)</h3>
 <p><b>Deadline:</b> Waterloo Sep 2027 deadline was 1 Dec 2026</p>
@@ -213,7 +231,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Waterloo minimum average 78%; both highly competitive</p>
 <p class="muted">Best tech jobs/name, but grades and deadlines make them reach options only.</p>
 <a class="btn" href="https://uwaterloo.ca/computer-science/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship russian government quota russia not confirmed open tuition free + small stipend (about rub 2,296/month minimum); living/travel/insurance own cost">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Russia</span><span class="badge">Not confirmed open</span></div>
 <h3>Russian Government Quota</h3>
 <p><b>Deadline:</b> Deadline unconfirmed; old portal closed 1 Dec 2026, moving to ruID</p>
@@ -221,7 +239,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Passport, degree/transcript with Russian translation, selection via Russian House Karachi</p>
 <p class="muted">Most places Russian-taught after free preparatory year. Never pay agents. Confirm live platform before applying.</p>
 <a class="btn" href="https://education-in-russia.com/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship open doors russian scholarship russia closed / next ~20 aug 2027 tuition-free place; travel/accommodation/insurance own cost">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Russia</span><span class="badge">Closed / next ~20 Aug 2027</span></div>
 <h3>Open Doors Russian Scholarship</h3>
 <p><b>Deadline:</b> 2026 round closed 1 Nov 2026</p>
@@ -229,7 +247,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Computer and Data Science track; online portfolio + exam</p>
 <p class="muted">Tuition-free at leading Russian universities. Extra grant may apply for Russian-taught programmes; verify officially.</p>
 <a class="btn" href="https://opendoors.studyinrussia.ru/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship itmo / innopolis information security russia verify 2027 grant quota/open doors or innopolis grant 20–100% tuition reduction possible">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Russia</span><span class="badge">Verify 2027 grant</span></div>
 <h3>ITMO / Innopolis Information Security</h3>
 <p><b>Deadline:</b> University deadlines vary</p>
@@ -237,7 +255,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> English track at ITMO; Innopolis Computer Security and Networks</p>
 <p class="muted">Best Russia fits for practical security. Verify stipend, dormitory, language and work obligation before accepting.</p>
 <a class="btn" href="https://en.itmo.ru/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship tu graz cybersecurity scholarship austria open, verify admission up to €17,600 over max 2 years">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Austria</span><span class="badge">Open, verify admission</span></div>
 <h3>TU Graz Cybersecurity Scholarship</h3>
 <p><b>Deadline:</b> Scholarship 15 Feb 2027; master&#x27;s admission procedure was 15 Dec 2026</p>
@@ -245,7 +263,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> New international master&#x27;s student, Information Security major</p>
 <p class="muted">Partial support, not full living funding. Verify you can still enter the master&#x27;s before applying.</p>
 <a class="btn" href="https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/cybersecurity-scholarships" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship chevening scholarship pakistan (+ abl partnership) united kingdom closed / next ~aug 2027 fully funded 1-year taught master&#x27;s">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">United Kingdom</span><span class="badge">Closed / next ~Aug 2027</span></div>
 <h3>Chevening Scholarship Pakistan (+ ABL partnership)</h3>
 <p><b>Deadline:</b> 2027-28 closed 6 Oct 2026</p>
@@ -253,7 +271,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Pakistan citizen, degree, 2,800 hours post-degree work experience, 3 UK courses, unconditional offer</p>
 <p class="muted">ABL partnership supports 2 Pakistani scholars/year from 2027-28 pool. Apply free only on Chevening.</p>
 <a class="btn" href="https://www.chevening.org/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Scholarship" data-search="scholarship kfupm thesis ms computer science — information security &amp; assurance saudi arabia saved application master&#x27;s sponsorship selective, not guaranteed; accept only funded offer in writing">
-<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" loading="eager">
+<img class="cardimg" src="images/scholarship.svg" alt="Scholarship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Saudi Arabia</span><span class="badge">Saved application</span></div>
 <h3>KFUPM Thesis MS Computer Science — Information Security &amp; Assurance</h3>
 <p><b>Deadline:</b> Rolling / portal dates</p>
@@ -261,7 +279,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> IELTS 6.5 / TOEFL iBT 70 / Duolingo 105, 2 recommenders, personal info</p>
 <p class="muted">Use only truthful Self Sponsored (International) category unless sponsorship is confirmed. No payment without funding clarity.</p>
 <a class="btn" href="https://www.kfupm.edu.sa/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship apng camp fellowship — malaysia malaysia open accommodation + meals + local transport; travel support by evaluation">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Malaysia</span><span class="badge">Open</span></div>
 <h3>APNG Camp Fellowship — Malaysia</h3>
 <p><b>Deadline:</b> 4 Jan 2027</p>
@@ -269,7 +287,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Asia-Pacific, age 18–35, interest in cybersecurity/Internet governance</p>
 <p class="muted">Camp 5–7 Mar 2027, Greater Kuala Lumpur. Visa is own responsibility; invitation letter provided.</p>
 <a class="btn" href="https://apngcamp.asia/19/index.html#main-slide" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship season of kde 2027 remote open unpaid; certificate + swag + mentor">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote</span><span class="badge">Open</span></div>
 <h3>Season of KDE 2027</h3>
 <p><b>Deadline:</b> 14 Jan 2027</p>
@@ -277,7 +295,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Anyone; code and non-code projects</p>
 <p class="muted">Work 23 Jan–20 Mar 2027. Discuss proposal with mentor first; proposal must be original, no AI-generated proposal.</p>
 <a class="btn" href="https://mentorship.kde.org/sok/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship unicef internships global / remote roles rolling paid monthly stipend by duty station">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Global / remote roles</span><span class="badge">Rolling</span></div>
 <h3>UNICEF Internships</h3>
 <p><b>Deadline:</b> Each vacancy has own deadline</p>
@@ -285,7 +303,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Age 18+, enrolled or graduated within past 2 years, English/French/Spanish</p>
 <p class="muted">Apply per vacancy on UNICEF Careers. Travel/visa support possible, not guaranteed. No fee ever.</p>
 <a class="btn" href="https://jobs.unicef.org/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship apnic fellowship / research fellowship asia-pacific watch early 2027 project support + conference travel for fellowship streams">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Asia-Pacific</span><span class="badge">Watch early 2027</span></div>
 <h3>APNIC Fellowship / Research Fellowship</h3>
 <p><b>Deadline:</b> 2027 round dates on official page</p>
@@ -293,7 +311,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Asia-Pacific Internet community; youth/professional/research streams</p>
 <p class="muted">Strong fit for DNS, routing, network security and email authentication work. One fellowship type per year.</p>
 <a class="btn" href="https://www.apnic.net/community/fellowship/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship icann fellowship — icann90 adelaide australia opens 22 mar 2027 travel support + mentor + training">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Australia</span><span class="badge">Opens 22 Mar 2027</span></div>
 <h3>ICANN Fellowship — ICANN90 Adelaide</h3>
 <p><b>Deadline:</b> 22 Apr 2027, 23:59 UTC</p>
@@ -301,7 +319,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Age 21+, ICANN Learn courses, interest in DNS/Internet governance</p>
 <p class="muted">Meeting 30 Oct–4 Nov 2027. Relevant to domain security and email authentication.</p>
 <a class="btn" href="https://www.icann.org/en/fellowship/how-to-apply" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship gsoc google summer of code 2027 remote prepare now paid stipend by project size/country">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote</span><span class="badge">Prepare now</span></div>
 <h3>Google Summer of Code 2027</h3>
 <p><b>Deadline:</b> Contributor applications 15–30 Mar 2027, 18:00 UTC</p>
@@ -309,7 +327,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Open-source contributor; discuss ideas with organisations 18 Feb–14 Mar</p>
 <p class="muted">Organisations announced 18 Feb 2027; coding begins 24 May 2027. Target security/email/open-source project.</p>
 <a class="btn" href="https://developers.google.com/open-source/gsoc/timeline" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship lfx mentorship spring 2027 (cncf) remote opens 3 feb 2027 stipend varies by country/project, reported us$1,000–6,600">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote</span><span class="badge">Opens 3 Feb 2027</span></div>
 <h3>LFX Mentorship Spring 2027 (CNCF)</h3>
 <p><b>Deadline:</b> 16 Feb 2027, 23:59 UTC</p>
@@ -317,7 +335,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Age 18+, project prerequisites, consistent full-time hours</p>
 <p class="muted">Programme 8 Mar–28 May 2027. Full-time commitment conflicts with 8-to-5 job; check before applying.</p>
 <a class="btn" href="https://lfx.linuxfoundation.org/tools/mentorship/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship outreachy may 2027 remote expected feb 2027 us$7,000 for 3 months">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote</span><span class="badge">Expected Feb 2027</span></div>
 <h3>Outreachy May 2027</h3>
 <p><b>Deadline:</b> Initial applications expected early Feb 2027</p>
@@ -325,7 +343,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> People facing underrepresentation/systemic bias/discrimination in tech; check eligibility honestly</p>
 <p class="muted">30 hrs/week, May–Aug. Contribution period before final application.</p>
 <a class="btn" href="https://www.outreachy.org/apply/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship european summer of code remote / europe hubs expected feb 2027 €4,800 for 3 months full-time equivalent">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote / Europe hubs</span><span class="badge">Expected Feb 2027</span></div>
 <h3>European Summer of Code</h3>
 <p><b>Deadline:</b> Batch dates expected Feb–Apr 2027</p>
@@ -333,7 +351,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Newcomers to open source worldwide</p>
 <p class="muted">Full-time remote; check job conflict and hub rules before applying.</p>
 <a class="btn" href="https://www.esoc.dev/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship igalia coding experience remote watch feb–apr 2027 €7,000 for 450 hours over 3 or 6 months">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Remote</span><span class="badge">Watch Feb–Apr 2027</span></div>
 <h3>Igalia Coding Experience</h3>
 <p><b>Deadline:</b> 2026 round closed 3 Apr 2026</p>
@@ -341,7 +359,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Students/newcomers; browsers, graphics, Linux, multimedia, web standards</p>
 <p class="muted">Less direct cyber fit, strong open-source proof if selected.</p>
 <a class="btn" href="https://www.igalia.com/coding-experience/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship internet society fellowship — internet safety &amp; security global closed / watch next cycle project stipend up to us$5,000">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Global</span><span class="badge">Closed / watch next cycle</span></div>
 <h3>Internet Society Fellowship — Internet Safety &amp; Security</h3>
 <p><b>Deadline:</b> 2027 cycle closed 18 Dec 2026</p>
@@ -349,7 +367,7 @@ html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 <p><b>Eligibility:</b> Internet safety/security project; pre-fellowship training required</p>
 <p class="muted">Good future fit for email-security/DNS project in Pakistan.</p>
 <a class="btn" href="https://www.internetsociety.org/fellowships/" target="_blank" rel="noopener">Official link ↗</a></article><article class="card" data-type="Internship" data-search="internship world bank wbg pioneers / adb internship global after master&#x27;s enrolment paid stipend; adb partial airfare">
-<img class="cardimg" src="images/internship.svg" alt="Internship poster" loading="eager">
+<img class="cardimg" src="images/internship.svg" alt="Internship poster" width="940" height="520" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='images/govt.svg'">
 <div class="top"><span class="org">Global</span><span class="badge">After master&#x27;s enrolment</span></div>
 <h3>World Bank WBG Pioneers / ADB Internship</h3>
 <p><b>Deadline:</b> Annual windows</p>
