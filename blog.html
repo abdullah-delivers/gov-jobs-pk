@@ -83,6 +83,15 @@ section.block{content-visibility:auto;contain-intrinsic-size:auto 520px}
 }
 @media(prefers-reduced-motion:reduce){.cardimg{animation:none}}
 html.noanim .cardimg{animation:none}
+
+
+/* === DEFERRED PICTURES (theme first, 30 Dec 2026) === */
+img[data-src]:not(.img-loaded){background:linear-gradient(120deg,#0a0a0a,#2a2103,#0a0a0a);background-size:220% 100%;animation:mgShimmer 1.6s ease-in-out infinite}
+img.img-loaded{animation:mgImgFade .55s ease both}
+@keyframes mgShimmer{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes mgImgFade{from{opacity:.35;filter:saturate(.6)}to{opacity:1;filter:none}}
+html.noanim img[data-src],html.noanim img.img-loaded{animation:none}
+@media(prefers-reduced-motion:reduce){img[data-src],img.img-loaded{animation:none}}
 </style></head>
 <body><header><img src="logo.svg" alt="GOVJOBS PK logo" width="44" height="44" style="vertical-align:middle;border-radius:12px;margin-right:10px" decoding="async"><b style="font-size:1.3rem">GOVJOBS <span style="color:#ffd400">PK</span> Blog</b> &nbsp; <a href="index.html">← Back to Jobs</a></header>
 <div class="wrap"><h1>Blog</h1><p>Guides for government job seekers in Pakistan.</p><div id="posts"></div></div>
@@ -131,6 +140,53 @@ document.getElementById('posts').innerHTML=POSTS.map(p=>`<article><span class="t
     setTimeout(function(){ document.querySelectorAll('.mg-reveal').forEach(function(el){ el.classList.add('mg-in'); }); }, 3500);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+
+
+<script>
+/* Deferred pictures: theme/text first, posters after load + idle, near viewport */
+(function(){
+  function load(img,delay){
+    if(img.dataset.loaded) return; img.dataset.loaded='1';
+    setTimeout(function(){
+      var real=img.getAttribute('data-src'); if(!real) return;
+      var pre=new Image();
+      pre.onload=function(){ img.src=real; img.classList.add('img-loaded'); };
+      pre.onerror=function(){ img.src='images/govt.svg'; img.classList.add('img-loaded'); };
+      pre.src=real;
+    },delay||0);
+  }
+  function start(){
+    var imgs=[].slice.call(document.querySelectorAll('img[data-src]'));
+    if(!imgs.length) return;
+    if('IntersectionObserver' in window){
+      var n=0;
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){ io.unobserve(en.target); load(en.target,(n++%6)*70); }
+        });
+      },{rootMargin:'260px 0px',threshold:.01});
+      imgs.forEach(function(img){ io.observe(img); });
+      /* Safety: load everything eventually even if observer misses */
+      setTimeout(function(){ imgs.forEach(function(img,i){ load(img,i*40); }); },6000);
+    }else{
+      imgs.forEach(function(img,i){ load(img,i*60); });
+    }
+  }
+  function idle(){
+    if('requestIdleCallback' in window) requestIdleCallback(start,{timeout:1400});
+    else setTimeout(start,500);
+  }
+  function init(){
+    /* Wait for the page itself first; pictures never block theme/contrast */
+    if(document.readyState==='complete') idle();
+    else window.addEventListener('load',idle);
+    /* Hard cap so pictures still appear on slow connections */
+    setTimeout(start,3500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
 })();
 </script>
 </body></html>
