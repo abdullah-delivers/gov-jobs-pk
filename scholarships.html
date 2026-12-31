@@ -25,6 +25,11 @@ footer{border-top:3px solid var(--yellow);background:#0a0a0a;color:#aaa;text-ali
 @media(max-width:640px){.grid{grid-template-columns:1fr}nav a{padding:8px}.heroimg{height:200px}}
 html[data-theme=light] header{background:#fff}html[data-theme=light] header .logo{color:#0a0a0a}html[data-theme=light] header nav a{color:#222}
 
+
+
+
+
+
 /* === MIDNIGHT GOLD PRO (Theme A, chosen 30 Dec 2026) === */
 :root{--yellow:#FFC400;--accent:#FFC400}
 ::selection{background:#FFC400;color:#111}
@@ -90,7 +95,6 @@ footer a:hover{transform:translateX(3px)}
 html.noanim .mg-reveal{opacity:1;transform:none}
 html.noanim h1 .y,html.noanim .y,html.noanim .badge.hot{animation:none}
 
-
 /* === PICTURE PERF (30 Dec 2026): fast, full-frame, no layout shift === */
 .cardimg{width:100%;height:auto;min-height:0;aspect-ratio:940/520;object-fit:cover;background:linear-gradient(120deg,#161616,#242005,#161616);background-size:220% 100%;animation:mgImgIn .55s ease both}
 .sheetimg{width:100%;height:auto;aspect-ratio:940/520;object-fit:cover;background:#161616}
@@ -107,7 +111,6 @@ section.block{content-visibility:auto;contain-intrinsic-size:auto 520px}
 @media(prefers-reduced-motion:reduce){.cardimg{animation:none}}
 html.noanim .cardimg{animation:none}
 
-
 /* === DEFERRED PICTURES (theme first, 30 Dec 2026) === */
 img[data-src]:not(.img-loaded){background:linear-gradient(120deg,#0a0a0a,#2a2103,#0a0a0a);background-size:220% 100%;animation:mgShimmer 1.6s ease-in-out infinite}
 img.img-loaded{animation:mgImgFade .55s ease both}
@@ -119,7 +122,7 @@ html.noanim img[data-src],html.noanim img.img-loaded{animation:none}
 <header><div class="wrap hbar"><a class="logo" href="index.html"><img src="logo.svg" width="40" height="40" alt="GOVJOBS PK logo">GOV<em>JOBS</em> PK</a>
 <nav><a href="index.html">Jobs</a><a href="scholarships.html">Scholarships & Internships</a><a href="blog.html">Blog</a>
 <button id="theme" style="min-height:40px;border-radius:11px;border:1px solid #333;background:#1c1c1c;color:#fff;font-weight:800;padding:0 14px">☀ Day</button></nav></div></header>
-<section class="hero"><div class="wrap"><span class="kicker">Updated 28 Dec 2026 • Official links only</span>
+<section class="hero"><div class="wrap"><span class="kicker">Updated 31 Dec 2026 • Official links only</span>
 <h1>Scholarships &<br><span class="y">Internships</span></h1>
 <p class="lead">Fully funded master's scholarships and international internships in one place — deadline, funding, eligibility and the official apply link for every programme. Always verify on the official page before applying or paying any fee.</p>
 <img class="heroimg" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27940%27 height=%27520%27%3E%3Crect width=%27940%27 height=%27520%27 fill=%27%23080808%27/%3E%3Crect y=%27496%27 width=%27940%27 height=%2724%27 fill=%27%23FFC400%27/%3E%3Ctext x=%27470%27 y=%27278%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2744%27 font-weight=%27900%27 letter-spacing=%277%27 fill=%27%23FFC400%27%3EGOVJOBS PK%3C/text%3E%3C/svg%3E" data-src="images/scholarship.svg" alt="Scholarships poster" width="940" height="520" loading="lazy" decoding="async" fetchpriority="low">
@@ -397,6 +400,9 @@ document.getElementById('q').addEventListener('input',render);document.getElemen
 document.getElementById('theme').onclick=function(){var h=document.documentElement;var light=h.dataset.theme!=='light';h.dataset.theme=light?'light':'dark';this.textContent=light?'🌙 Night':'☀ Day';};
 </script>
 
+
+
+
 <script>
 /* Midnight Gold Pro reactions: counters + scroll reveal (progressive, safe if unsupported) */
 (function(){
@@ -431,7 +437,6 @@ document.getElementById('theme').onclick=function(){var h=document.documentEleme
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
 })();
 </script>
-
 
 <script>
 /* Deferred pictures: theme/text first, posters after load + idle, near viewport */
